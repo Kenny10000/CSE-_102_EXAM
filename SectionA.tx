@@ -1,0 +1,28 @@
+1. Define lists/arrays in programming language. List and explain five (5) common methods that can be used
+to manipulate them. Show short examples in your chosen language (JavaScript or Python).
+
+Answer:
+
+Lists - Lists is a collection of items that are ordered and changeable. Lists are written with square
+brackets. In Python, lists are mutable, meaning that their contents can be changed after they are created.
+
+Arrays - Arrays are a data structure that can store multiple values of the same type in a single variable.
+
+methods to manipulate lists/arrays: 
+1. append 
+2. extend 
+3. insert 
+4. remove 
+5. pop 
+
+Example in Python:
+
+python
+# Define a list
+my_list = [1, 2, 3, 4, 5]
+
+# Append an item to the end of the list
+my_list.append(6)
+print(my_list)  # Output: [1, 2, 3, 4, 5, 6]
+
+# Extend the list with another list
